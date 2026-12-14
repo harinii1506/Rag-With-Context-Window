@@ -71,7 +71,7 @@ function CodeBlock({
           className="btn-icon"
           onClick={handleCopy}
           aria-label="Copy code block"
-          style={{ color: '#F1E2D1', gap: '0.3rem', fontSize: '0.72rem' }}
+          style={{ color: '#CCFBFA', gap: '0.3rem', fontSize: '0.72rem' }}
         >
           {copied ? <Check size={13} /> : <Copy size={13} />}
           <span>{copied ? 'Copied' : 'Copy'}</span>

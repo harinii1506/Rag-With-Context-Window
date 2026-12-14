@@ -407,7 +407,7 @@ export default function StudyModePage() {
                                     bg = 'var(--color-status-ok-bg)';
                                     border = 'var(--color-wine)';
                                   } else if (isChosen && !isCorrect) {
-                                    bg = 'rgba(129, 11, 56, 0.14)';
+                                    bg = 'rgba(242, 145, 145, 0.35)';
                                     border = 'var(--color-burgundy)';
                                   }
                                 } else if (isChosen) {

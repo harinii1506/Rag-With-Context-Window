@@ -1,4 +1,4 @@
-"""FastAPI backend server for CogniRAG."""
+"""FastAPI backend server for ELORA."""
 
 from __future__ import annotations
 
@@ -58,7 +58,7 @@ async def lifespan(_app: FastAPI):
     yield
 
 
-app = FastAPI(title="CogniRAG API", version="1.0.0", lifespan=lifespan)
+app = FastAPI(title="ELORA API", version="1.0.0", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
@@ -1347,7 +1347,7 @@ def export_conversation_pdf(conv_id: str) -> Response:
         )
 
     safe_title = "".join(c if c.isalnum() or c in " _-" else "_" for c in conv["title"]).strip() or "conversation"
-    filename = f"CogniRAG_{safe_title[:48]}.pdf"
+    filename = f"ELORA_{safe_title[:48]}.pdf"
     return Response(
         content=pdf_bytes,
         media_type="application/pdf",

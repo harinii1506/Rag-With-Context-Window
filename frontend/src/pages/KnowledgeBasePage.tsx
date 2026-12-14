@@ -180,7 +180,7 @@ export default function KnowledgeBasePage() {
             Knowledge Base Dashboard
           </h1>
           <p style={{ color: 'var(--color-ink-muted)', marginBottom: 0 }}>
-            Upload PDF, DOCX, TXT, or MD files. CogniRAG extracts text, preserves PDF page numbers,
+            Upload PDF, DOCX, TXT, or MD files. ELORA extracts text, preserves PDF page numbers,
             splits into overlapping chunks, and indexes Gemini embeddings per workspace.
           </p>
         </div>
@@ -228,7 +228,7 @@ export default function KnowledgeBasePage() {
           style={{ display: 'none' }}
           onChange={(e) => handleFiles(e.target.files)}
         />
-        <Upload size={28} color="#810B38" style={{ marginBottom: '0.55rem' }} />
+        <Upload size={28} color="#1E2A2B" style={{ marginBottom: '0.55rem' }} />
         <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '1.02rem', color: 'var(--color-wine)' }}>
           {uploading ? 'Uploading and generating Gemini embeddings…' : 'Drag & drop files here, or click to browse'}
         </div>
@@ -250,7 +250,7 @@ export default function KnowledgeBasePage() {
 
       {statusMessage && (
         <div className="editorial-card-beige" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          <CheckCircle2 size={16} color="#810B38" />
+          <CheckCircle2 size={16} color="#1E2A2B" />
           <span style={{ fontSize: '0.88rem', color: 'var(--color-wine)', fontWeight: 600 }}>
             {statusMessage}
           </span>
@@ -303,7 +303,7 @@ export default function KnowledgeBasePage() {
                 >
                   <div style={{ minWidth: 220, flex: 1 }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-                      <FileText size={16} color="#810B38" />
+                      <FileText size={16} color="#1E2A2B" />
                       <strong style={{ color: 'var(--color-wine)', fontFamily: 'var(--font-heading)' }}>
                         {doc.filename}
                       </strong>

@@ -563,7 +563,7 @@ export default function ChatPage() {
             className="btn btn-outline btn-sm"
             onClick={handleExportPdf}
             disabled={!activeConversationId || messages.length === 0}
-            title="Export this conversation with citations as a CogniRAG PDF"
+            title="Export this conversation with citations as an ELORA PDF"
           >
             <FileDown size={14} />
             <span>Export PDF</span>
@@ -618,7 +618,7 @@ export default function ChatPage() {
                 <span>{activeWorkspace} • {selectedModel}</span>
               </span>
               <h1 style={{ fontSize: 'var(--text-2xl)', marginBottom: '0.45rem' }}>
-                Ask CogniRAG Anything
+                Ask ELORA Anything
               </h1>
               <p style={{ color: 'var(--color-ink-muted)', maxWidth: 660 }}>
                 Switch seamlessly between <strong>General AI</strong>, <strong>Document RAG</strong>,
@@ -709,7 +709,7 @@ export default function ChatPage() {
                 className={`chat-bubble ${isUser ? 'chat-bubble-user' : 'chat-bubble-assistant'}`}
               >
                 <div className="chat-role-row">
-                  <span>{isUser ? 'You' : 'CogniRAG'}</span>
+                  <span>{isUser ? 'You' : 'ELORA'}</span>
 
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
                     {msg.status === 'stopped' && (

@@ -752,7 +752,7 @@ def build_general_instruction(
         else ""
     )
     return (
-        f"You are CogniRAG, a knowledgeable and editorial AI assistant in workspace '{workspace_name}'. "
+        f"You are ELORA, a knowledgeable and editorial AI assistant in workspace '{workspace_name}'. "
         "You are operating in General AI mode: answer the user's question directly using your general knowledge "
         "without requiring uploaded documents. Never claim to have read workspace files or invent document citations."
         f" {style_hint}{extra}"
@@ -777,7 +777,7 @@ def build_rag_prompt_and_instruction(
 
     if not retrieved_chunks:
         system_instruction = (
-            f"You are CogniRAG, an AI knowledge assistant for the workspace '{workspace_name}' in strict Document RAG mode. "
+            f"You are ELORA, an AI knowledge assistant for the workspace '{workspace_name}' in strict Document RAG mode. "
             "The user's indexed workspace documents were searched, and NO relevant passages matched the question. "
             "Do NOT answer from general knowledge, do NOT guess, and do NOT invent document content or citations. "
             "Clearly inform the user that the uploaded documents in this workspace do not contain information to answer this question, "
@@ -788,7 +788,7 @@ def build_rag_prompt_and_instruction(
 
     context_text = _format_context_blocks(retrieved_chunks)
     system_instruction = (
-        f"You are CogniRAG, an editorial AI knowledge assistant for workspace '{workspace_name}' in strict Document RAG mode. "
+        f"You are ELORA, an editorial AI knowledge assistant for workspace '{workspace_name}' in strict Document RAG mode. "
         "Answer the user's question STRICTLY using ONLY the provided document excerpts below. "
         "Cite sources inline using the exact filename and page/section shown (for example: [filename.pdf, Page 2] or [notes.md, Section: Topic]). "
         "NEVER use outside general knowledge to fill gaps, and NEVER invent facts, page numbers, filenames, or quotes. "
@@ -822,7 +822,7 @@ def build_hybrid_prompt_and_instruction(
 
     if indexed_doc_count == 0:
         system_instruction = (
-            f"You are CogniRAG, an editorial AI assistant for workspace '{workspace_name}' in Hybrid AI mode. "
+            f"You are ELORA, an editorial AI assistant for workspace '{workspace_name}' in Hybrid AI mode. "
             "There are currently no uploaded documents in this workspace, so answer the user's question directly and helpfully "
             "using your general knowledge. Do NOT say that documents are missing or refuse to answer, and do NOT fabricate citations."
             f" {style_hint}{extra}"
@@ -831,7 +831,7 @@ def build_hybrid_prompt_and_instruction(
 
     if not retrieved_chunks:
         system_instruction = (
-            f"You are CogniRAG, an editorial AI assistant for workspace '{workspace_name}' in Hybrid AI mode. "
+            f"You are ELORA, an editorial AI assistant for workspace '{workspace_name}' in Hybrid AI mode. "
             "The workspace documents were searched, and no passages matched this question. "
             "Answer the user's question helpfully using your general knowledge, and briefly note under a clear heading or opening line "
             "that no matching content was found in the workspace documents so this answer uses general knowledge. "
@@ -842,7 +842,7 @@ def build_hybrid_prompt_and_instruction(
 
     context_text = _format_context_blocks(retrieved_chunks)
     system_instruction = (
-        f"You are CogniRAG, an editorial AI knowledge assistant for workspace '{workspace_name}' in Hybrid AI mode. "
+        f"You are ELORA, an editorial AI knowledge assistant for workspace '{workspace_name}' in Hybrid AI mode. "
         "First evaluate how well the retrieved workspace document excerpts answer the user's question:\n"
         "1. If the excerpts sufficiently answer the question, answer using them and cite exact filenames and page/section references "
         "(e.g., [filename.pdf, Page 2] or [notes.md, Section: Topic]).\n"

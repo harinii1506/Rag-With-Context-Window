@@ -1,1 +1,1 @@
-# CogniRAG Backend Package
+# ELORA Backend Package

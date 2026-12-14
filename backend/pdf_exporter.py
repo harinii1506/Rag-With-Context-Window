@@ -1,4 +1,4 @@
-"""Server-side editorial PDF exporter using ReportLab in CogniRAG's burgundy & cream identity."""
+"""Server-side editorial PDF exporter using ReportLab in ELORA's burgundy & cream identity."""
 
 from __future__ import annotations
 
@@ -66,8 +66,8 @@ def build_conversation_pdf(
         rightMargin=0.7 * inch,
         topMargin=0.65 * inch,
         bottomMargin=0.65 * inch,
-        title=f"CogniRAG - {conversation.get('title', 'Conversation')}",
-        author="CogniRAG",
+        title=f"ELORA - {conversation.get('title', 'Conversation')}",
+        author="ELORA",
     )
 
     styles = getSampleStyleSheet()
@@ -160,7 +160,7 @@ def build_conversation_pdf(
     banner = Table(
         [
             [
-                Paragraph("CogniRAG", brand_title_style),
+                Paragraph("ELORA", brand_title_style),
                 Paragraph(
                     f"AI Assistant with Your Knowledge<br/>Workspace: {html.escape(workspace_name)}",
                     brand_sub_style,
@@ -197,7 +197,7 @@ def build_conversation_pdf(
     else:
         for msg in messages:
             is_user = msg.get("role") == "user"
-            role_label = "USER QUESTION" if is_user else "COGNIRAG RESPONSE"
+            role_label = "USER QUESTION" if is_user else "ELORA RESPONSE"
             bg_color = CREAM_ELEVATED if is_user else CREAM
             border_color = BEIGE if is_user else BURGUNDY
 

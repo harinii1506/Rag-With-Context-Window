@@ -28,7 +28,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading);
-  color: var(--color-wine);
+  color: var(--color-ink);
   margin: 0 0 0.55rem;
   line-height: 1.2;
   letter-spacing: -0.025em;
@@ -58,7 +58,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-burgundy);
+  outline: 2px solid var(--color-highlight);
   outline-offset: 2px;
 }
 
@@ -66,8 +66,8 @@ textarea {
   position: absolute;
   left: -9999px;
   top: 0;
-  background-color: var(--color-burgundy);
-  color: var(--color-cream);
+  background-color: var(--color-accent);
+  color: var(--color-ink);
   padding: 0.65rem 1.1rem;
   font-family: var(--font-heading);
   font-weight: 600;
@@ -89,15 +89,15 @@ textarea {
   position: relative;
 }
 
-/* Burgundy Sidebar */
+/* Secondary Surface Sidebar (25% #F7ADAD) */
 .sidebar {
   width: var(--sidebar-width);
   flex-shrink: 0;
-  background-color: var(--color-burgundy);
-  color: var(--color-cream);
+  background-color: var(--color-secondary);
+  color: var(--color-ink);
   display: flex;
   flex-direction: column;
-  border-right: 1px solid var(--color-wine);
+  border-right: 1px solid var(--color-border-strong);
   height: 100vh;
   position: sticky;
   top: 0;
@@ -120,14 +120,14 @@ textarea {
   font-family: var(--font-heading);
   font-weight: 800;
   font-size: 1.12rem;
-  color: var(--color-cream);
+  color: var(--color-ink);
   letter-spacing: -0.02em;
   line-height: 1.1;
 }
 
 .brand-tagline {
   font-size: 0.72rem;
-  color: var(--color-beige);
+  color: var(--color-ink-secondary);
   letter-spacing: 0.01em;
 }
 
@@ -147,21 +147,21 @@ textarea {
   padding: 0.52rem 0.75rem 0.52rem 2.15rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--color-sidebar-border);
-  background-color: rgba(90, 23, 32, 0.55);
-  color: var(--color-cream);
+  background-color: var(--color-dominant);
+  color: var(--color-ink);
   font-size: var(--text-sm);
   transition: border-color var(--transition-fast), background-color var(--transition-fast);
 }
 
 .sidebar-search input::placeholder {
-  color: var(--color-beige);
-  opacity: 0.78;
+  color: var(--color-ink-muted);
+  opacity: 0.85;
 }
 
 .sidebar-search input:focus {
   outline: none;
-  border-color: var(--color-beige);
-  background-color: var(--color-wine);
+  border-color: var(--color-accent);
+  background-color: var(--color-dominant);
 }
 
 .sidebar-search-icon {
@@ -169,7 +169,7 @@ textarea {
   left: 0.7rem;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--color-beige);
+  color: var(--color-ink-muted);
   pointer-events: none;
 }
 
@@ -185,7 +185,7 @@ textarea {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.09em;
-  color: var(--color-beige);
+  color: var(--color-ink-secondary);
   padding: 0.65rem 0.55rem 0.35rem;
 }
 
@@ -198,7 +198,7 @@ textarea {
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
   background: transparent;
-  color: var(--color-cream);
+  color: var(--color-ink);
   font-size: var(--text-sm);
   font-weight: 500;
   cursor: pointer;
@@ -212,7 +212,7 @@ textarea {
 
 .nav-item.active {
   background-color: var(--color-sidebar-active);
-  border-color: var(--color-sidebar-border);
+  border-color: var(--color-highlight);
   font-weight: 600;
 }
 
@@ -222,22 +222,22 @@ textarea {
 
 .history-group-title {
   font-size: 0.72rem;
-  color: var(--color-beige);
-  opacity: 0.85;
+  color: var(--color-ink-secondary);
+  opacity: 0.9;
   padding: 0.45rem 0.55rem 0.2rem;
   font-weight: 600;
 }
 
 .history-empty {
   font-size: 0.76rem;
-  color: rgba(241, 226, 209, 0.65);
+  color: var(--color-ink-muted);
   padding: 0.2rem 0.55rem 0.4rem;
 }
 
 .sidebar-footer {
   padding: 0.85rem 1rem;
   border-top: 1px solid var(--color-sidebar-border);
-  background-color: var(--color-wine);
+  background-color: var(--color-secondary);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -255,8 +255,8 @@ textarea {
   width: 34px;
   height: 34px;
   border-radius: var(--radius-sm);
-  background-color: var(--color-cream);
-  color: var(--color-burgundy);
+  background-color: var(--color-accent);
+  color: var(--color-ink);
   display: grid;
   place-items: center;
   font-family: var(--font-heading);
@@ -291,7 +291,7 @@ textarea {
   gap: 1rem;
   padding: 0 1.75rem;
   border-bottom: 1px solid var(--color-border);
-  background-color: rgba(241, 226, 209, 0.9);
+  background-color: rgba(204, 251, 250, 0.92);
   backdrop-filter: blur(8px);
   position: sticky;
   top: 0;
@@ -328,7 +328,7 @@ textarea {
   border-radius: var(--radius-sm);
   border: 1px solid var(--color-border-strong);
   background-color: var(--color-cream-elevated);
-  color: var(--color-wine);
+  color: var(--color-ink);
   cursor: pointer;
 }
 
@@ -352,7 +352,7 @@ textarea {
     display: block;
     position: fixed;
     inset: 0;
-    background: rgba(42, 10, 16, 0.45);
+    background: rgba(30, 42, 43, 0.35);
     z-index: 35;
   }
 
@@ -406,7 +406,7 @@ textarea {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.09em;
-  color: var(--color-burgundy);
+  color: var(--color-ink-secondary);
   margin-bottom: 0.45rem;
 }
 
@@ -428,42 +428,42 @@ textarea {
 }
 
 .btn-burgundy {
-  background-color: var(--color-burgundy);
-  color: var(--color-cream);
+  background-color: var(--color-accent);
+  color: var(--color-ink);
 }
 
 .btn-burgundy:hover:not(:disabled) {
-  background-color: var(--color-burgundy-hover);
+  background-color: var(--color-highlight);
 }
 
 .btn-wine {
-  background-color: var(--color-wine);
-  color: var(--color-cream);
+  background-color: var(--color-highlight);
+  color: var(--color-ink);
 }
 
 .btn-wine:hover:not(:disabled) {
-  background-color: var(--color-wine-dark);
+  background-color: var(--color-accent);
 }
 
 .btn-cream {
-  background-color: var(--color-cream);
-  color: var(--color-wine);
-  border-color: var(--color-beige);
+  background-color: var(--color-dominant);
+  color: var(--color-ink);
+  border-color: var(--color-border-strong);
 }
 
 .btn-cream:hover:not(:disabled) {
-  background-color: var(--color-cream-elevated);
+  background-color: var(--color-accent);
 }
 
 .btn-outline {
   background-color: transparent;
   border-color: var(--color-border-strong);
-  color: var(--color-wine);
+  color: var(--color-ink);
 }
 
 .btn-outline:hover:not(:disabled) {
-  background-color: var(--color-cream-muted);
-  border-color: var(--color-wine);
+  background-color: var(--color-accent);
+  border-color: var(--color-border-strong);
 }
 
 /* Badges */
@@ -476,15 +476,15 @@ textarea {
   font-family: var(--font-heading);
   font-size: 0.74rem;
   font-weight: 600;
-  border: 1px solid var(--color-border);
-  background-color: var(--color-cream-muted);
-  color: var(--color-wine);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-dominant);
+  color: var(--color-ink);
 }
 
 .tag-burgundy {
-  background-color: var(--color-burgundy);
-  border-color: var(--color-burgundy);
-  color: var(--color-cream);
+  background-color: var(--color-highlight);
+  border-color: var(--color-highlight);
+  color: var(--color-ink);
 }
 
 /* Grids */
@@ -524,9 +524,9 @@ textarea {
   font-family: var(--font-mono);
   font-size: 0.84rem;
   line-height: 1.55;
-  background-color: var(--color-wine-dark);
-  color: var(--color-cream);
-  border: 1px solid var(--color-wine);
+  background-color: var(--color-ink);
+  color: var(--color-dominant);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-sm);
   padding: 1rem 1.15rem;
   overflow-x: auto;
@@ -538,15 +538,15 @@ textarea {
   padding: 0.62rem 0.85rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--color-border-strong);
-  background-color: var(--color-cream-elevated);
+  background-color: var(--color-dominant);
   color: var(--color-ink);
   font-size: var(--text-sm);
 }
 
 .input-field:focus {
   outline: none;
-  border-color: var(--color-burgundy);
-  box-shadow: 0 0 0 2px rgba(129, 11, 56, 0.14);
+  border-color: var(--color-highlight);
+  box-shadow: 0 0 0 2px rgba(242, 145, 145, 0.32);
 }
 
 
@@ -579,7 +579,7 @@ textarea {
 }
 
 .sidebar .btn-icon:hover {
-  background-color: rgba(241, 226, 209, 0.14);
+  background-color: rgba(204, 251, 250, 0.55);
 }
 
 .history-row {
@@ -597,7 +597,7 @@ textarea {
 
 .history-row.active {
   background-color: var(--color-sidebar-active);
-  border: 1px solid var(--color-sidebar-border);
+  border: 1px solid var(--color-highlight);
 }
 
 .history-select-btn {
@@ -605,7 +605,7 @@ textarea {
   min-width: 0;
   background: transparent;
   border: none;
-  color: var(--color-cream);
+  color: var(--color-ink);
   text-align: left;
   cursor: pointer;
   padding: 0.28rem 0.32rem;
@@ -687,14 +687,14 @@ textarea {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--color-wine);
+  color: var(--color-ink-secondary);
 }
 
 .chat-composer {
   position: sticky;
   bottom: 0.85rem;
   z-index: 15;
-  background-color: rgba(248, 239, 229, 0.96);
+  background-color: rgba(204, 251, 250, 0.95);
   backdrop-filter: blur(10px);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
@@ -714,7 +714,7 @@ textarea {
   margin-top: 1rem;
   margin-bottom: 0.45rem;
   font-family: var(--font-heading);
-  color: var(--color-wine);
+  color: var(--color-ink);
 }
 
 .markdown-body ul,
@@ -730,9 +730,9 @@ textarea {
 .markdown-body blockquote {
   margin: 0.75rem 0;
   padding: 0.5rem 0.9rem;
-  border-left: 3px solid var(--color-burgundy);
-  background-color: var(--color-cream-muted);
-  color: var(--color-wine);
+  border-left: 3px solid var(--color-highlight);
+  background-color: rgba(204, 251, 250, 0.45);
+  color: var(--color-ink);
   border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
 }
 
@@ -751,27 +751,27 @@ textarea {
 }
 
 .markdown-body th {
-  background-color: var(--color-cream-muted);
-  color: var(--color-wine);
+  background-color: var(--color-accent);
+  color: var(--color-ink);
   font-family: var(--font-heading);
 }
 
 .markdown-body :not(pre) > code {
   font-family: var(--font-mono);
   font-size: 0.86em;
-  background-color: var(--color-cream-muted);
-  color: var(--color-burgundy);
+  background-color: var(--color-accent);
+  color: var(--color-ink);
   padding: 0.12rem 0.36rem;
   border-radius: 4px;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
 }
 
 .code-block-wrap {
   margin: 0.75rem 0;
   border-radius: var(--radius-sm);
   overflow: hidden;
-  border: 1px solid var(--color-wine);
-  background-color: var(--color-wine-dark);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-ink);
 }
 
 .code-block-header {
@@ -779,8 +779,8 @@ textarea {
   align-items: center;
   justify-content: space-between;
   padding: 0.4rem 0.85rem;
-  background-color: var(--color-wine);
-  color: var(--color-beige);
+  background-color: var(--color-ink-secondary);
+  color: var(--color-dominant);
   font-family: var(--font-mono);
   font-size: 0.74rem;
 }
@@ -789,39 +789,40 @@ textarea {
   margin: 0;
   padding: 0.85rem 1rem;
   overflow-x: auto;
-  color: var(--color-cream);
+  color: var(--color-dominant);
   font-size: 0.84rem;
   line-height: 1.55;
 }
 
-/* Harmonized Highlight.js Warm Editorial Tokens */
+/* Harmonized Highlight.js Pastel Tokens */
 .hljs-keyword,
 .hljs-selector-tag,
 .hljs-literal {
-  color: #F4B6C2;
+  color: #F29191;
   font-weight: 600;
 }
 
 .hljs-string,
 .hljs-attr,
 .hljs-attribute {
-  color: #E8D0B3;
+  color: #B1E5E6;
 }
 
 .hljs-title,
 .hljs-section,
 .hljs-function .hljs-title {
-  color: #FFF4E6;
+  color: #CCFBFA;
   font-weight: 600;
 }
 
 .hljs-number,
 .hljs-built_in {
-  color: #DCC3AA;
+  color: #F7ADAD;
 }
 
 .hljs-comment {
-  color: #B48A8F;
+  color: #B1E5E6;
+  opacity: 0.7;
   font-style: italic;
 }
 
@@ -896,17 +897,17 @@ textarea {
   position: absolute;
   inset: 0;
   transform: rotateY(180deg);
-  background-color: var(--color-wine);
-  color: var(--color-cream);
-  border-color: var(--color-wine-dark);
+  background-color: var(--color-highlight);
+  color: var(--color-ink);
+  border-color: var(--color-secondary);
 }
 
 .alert-banner {
   padding: 0.75rem 1rem;
   border-radius: var(--radius-sm);
-  border: 1px solid var(--color-burgundy);
-  background-color: rgba(129, 11, 56, 0.08);
-  color: var(--color-wine);
+  border: 1px solid var(--color-secondary);
+  background-color: rgba(247, 173, 173, 0.38);
+  color: var(--color-ink);
   font-size: var(--text-sm);
   display: flex;
   align-items: center;
@@ -925,7 +926,7 @@ textarea {
 
 .progress-fill {
   height: 100%;
-  background-color: var(--color-burgundy);
+  background-color: var(--color-highlight);
   transition: width 180ms ease;
 }
 
@@ -968,7 +969,7 @@ textarea {
   border-radius: var(--radius-xs);
   border: 1px solid transparent;
   background: transparent;
-  color: var(--color-wine);
+  color: var(--color-ink);
   font-family: var(--font-heading);
   font-size: 0.78rem;
   font-weight: 600;
@@ -978,12 +979,12 @@ textarea {
 }
 
 .mode-option-btn:hover:not(:disabled) {
-  background-color: var(--color-cream-muted);
+  background-color: var(--color-accent);
 }
 
 .mode-option-btn.active {
-  background-color: var(--color-burgundy);
-  color: var(--color-cream);
+  background-color: var(--color-highlight);
+  color: var(--color-ink);
 }
 
 .mode-description {

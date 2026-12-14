@@ -175,7 +175,7 @@ export default function SettingsPage() {
         {/* Appearance & Accessibility */}
         <section className="editorial-card">
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.85rem' }}>
-            <Accessibility size={18} color="#810B38" />
+            <Accessibility size={18} color="#1E2A2B" />
             <h2 style={{ margin: 0, fontSize: 'var(--text-lg)' }}>Typography, Theme &amp; Motion</h2>
           </div>
 
@@ -206,8 +206,8 @@ export default function SettingsPage() {
             <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
               {(
                 [
-                  { id: 'warm-cream', label: 'Warm Cream (#F1E2D1)' },
-                  { id: 'soft-parchment', label: 'Soft Parchment' },
+                  { id: 'warm-cream', label: 'Light Aqua (#CCFBFA)' },
+                  { id: 'soft-parchment', label: 'Soft Aqua (#B1E5E6)' },
                 ] as { id: ThemePreference; label: string }[]
               ).map((t) => (
                 <button
@@ -265,7 +265,7 @@ export default function SettingsPage() {
         {/* Device Profile & Chat History Management */}
         <section className="editorial-card">
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.85rem' }}>
-            <Cpu size={18} color="#810B38" />
+            <Cpu size={18} color="#1E2A2B" />
             <h2 style={{ margin: 0, fontSize: 'var(--text-lg)' }}>
               Device Profile &amp; Chat History
             </h2>

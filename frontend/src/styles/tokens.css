@@ -1,31 +1,37 @@
 :root {
-  /* Approved Brand Color Palette */
-  --color-burgundy: #810B38;
-  --color-burgundy-hover: #6B082E;
-  --color-burgundy-soft: rgba(129, 11, 56, 0.08);
-  --color-cream: #F1E2D1;
-  --color-cream-elevated: #F8EFE5;
-  --color-cream-muted: #E9D5C0;
-  --color-beige: #DCC3AA;
-  --color-beige-strong: #CBB094;
-  --color-wine: #5A1720;
-  --color-wine-dark: #3B0D14;
+  /* ELORA 60-25-10-5 Pastel Palette (Exact Distribution) */
+  --color-dominant: #CCFBFA;    /* 60% Dominant (Backgrounds & Large Surfaces) */
+  --color-secondary: #F7ADAD;   /* 25% Secondary (Sidebar, Cards, Panels) */
+  --color-accent: #B1E5E6;      /* 10% Supporting Accent (Buttons, Nav, Interactive) */
+  --color-highlight: #F29191;   /*  5% Primary Highlight (Hovers, Badges, Indicators) */
 
-  /* Editorial Ink & Hairlines derived strictly from Deep Wine & Cream */
-  --color-ink: #2A0A10;
-  --color-ink-secondary: #5A1720;
-  --color-ink-muted: #75464E;
-  --color-border: #D6BEA6;
-  --color-border-strong: #BC9E82;
-  --color-sidebar-border: rgba(241, 226, 209, 0.16);
-  --color-sidebar-hover: rgba(90, 23, 32, 0.72);
-  --color-sidebar-active: #5A1720;
+  /* Semantic Theme Tokens */
+  --color-burgundy: #B1E5E6;
+  --color-burgundy-hover: #F29191;
+  --color-burgundy-soft: rgba(177, 229, 230, 0.35);
+  --color-cream: #CCFBFA;
+  --color-cream-elevated: #F7ADAD;
+  --color-cream-muted: #B1E5E6;
+  --color-beige: #B1E5E6;
+  --color-beige-strong: #F29191;
+  --color-wine: #262D2E;
+  --color-wine-dark: #1E2A2B;
 
-  /* Semantic Status (Harmonized with Burgundy / Wine / Cream) */
-  --color-status-ok-bg: #EADAC8;
-  --color-status-ok-text: #3B0D14;
-  --color-status-warn-bg: #E5C8AF;
-  --color-status-warn-text: #5A1720;
+  /* Neutral Ink & Hairlines for Readable Contrast */
+  --color-ink: #1E2A2B;
+  --color-ink-secondary: #262D2E;
+  --color-ink-muted: #343C3D;
+  --color-border: rgba(30, 42, 43, 0.14);
+  --color-border-strong: rgba(30, 42, 43, 0.24);
+  --color-sidebar-border: rgba(30, 42, 43, 0.16);
+  --color-sidebar-hover: rgba(204, 251, 250, 0.55);
+  --color-sidebar-active: #B1E5E6;
+
+  /* Semantic Status (Harmonized with Aqua & Pink) */
+  --color-status-ok-bg: #B1E5E6;
+  --color-status-ok-text: #1E2A2B;
+  --color-status-warn-bg: #F29191;
+  --color-status-warn-text: #1E2A2B;
 
   /* Typography */
   --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
@@ -48,17 +54,17 @@
   --radius-sm: 6px;
   --radius-md: 10px;
 
-  /* Subtle Warm Shadows */
-  --shadow-subtle: 0 1px 3px rgba(90, 23, 32, 0.06);
-  --shadow-editorial: 0 8px 24px rgba(90, 23, 32, 0.08);
+  /* Subtle Minimal Shadows */
+  --shadow-subtle: 0 1px 3px rgba(30, 42, 43, 0.08);
+  --shadow-editorial: 0 8px 24px rgba(30, 42, 43, 0.1);
   --transition-fast: 160ms cubic-bezier(0.22, 1, 0.36, 1);
   --transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 :root[data-theme='soft-parchment'] {
-  --color-cream: #EAD8C3;
-  --color-cream-elevated: #F4E8DA;
-  --color-cream-muted: #DFC8AE;
+  --color-cream: #B1E5E6;
+  --color-cream-elevated: #F7ADAD;
+  --color-cream-muted: #CCFBFA;
 }
 
 :root[data-font-scale='compact'] {

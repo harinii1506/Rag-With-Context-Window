@@ -186,16 +186,16 @@ function RibbonScene({
 
   return (
     <>
-      <ambientLight intensity={0.95} color="#F8EFE5" />
-      <hemisphereLight args={['#F8EFE5', '#5A1720', 0.85]} />
-      <directionalLight position={[5, 6, 4]} intensity={1.45} color="#FFF8F0" />
-      <directionalLight position={[-5, -3, 2]} intensity={0.65} color="#DCC3AA" />
-      <pointLight position={[2, 1, 3]} intensity={0.55} color="#F1E2D1" />
+      <ambientLight intensity={0.95} color="#CCFBFA" />
+      <hemisphereLight args={['#CCFBFA', '#B1E5E6', 0.85]} />
+      <directionalLight position={[5, 6, 4]} intensity={1.45} color="#CCFBFA" />
+      <directionalLight position={[-5, -3, 2]} intensity={0.65} color="#B1E5E6" />
+      <pointLight position={[2, 1, 3]} intensity={0.55} color="#F7ADAD" />
 
       <group ref={groupRef} position={[0.45, 0, -0.4]}>
         <mesh ref={primaryRef} geometry={primaryGeo}>
           <meshPhysicalMaterial
-            color="#810B38"
+            color="#F29191"
             roughness={0.44}
             metalness={0.08}
             clearcoat={0.22}
@@ -208,7 +208,7 @@ function RibbonScene({
 
         <mesh ref={secondaryRef} geometry={secondaryGeo}>
           <meshPhysicalMaterial
-            color="#DCC3AA"
+            color="#B1E5E6"
             roughness={0.52}
             metalness={0.04}
             clearcoat={0.14}
@@ -221,7 +221,7 @@ function RibbonScene({
 
         <mesh ref={accentRef} geometry={accentGeo}>
           <meshStandardMaterial
-            color="#5A1720"
+            color="#F7ADAD"
             roughness={0.5}
             metalness={0.08}
             side={THREE.DoubleSide}
@@ -245,15 +245,15 @@ function StaticRibbonFallback() {
       <path
         d="M-60,120 C240,180 420,420 760,460 C980,485 1120,620 1280,720"
         fill="none"
-        stroke="#810B38"
-        strokeOpacity="0.22"
+        stroke="#F29191"
+        strokeOpacity="0.32"
         strokeWidth="88"
         strokeLinecap="round"
       />
       <path
         d="M-40,680 C260,540 520,380 860,260 C1040,195 1140,110 1260,40"
         fill="none"
-        stroke="#DCC3AA"
+        stroke="#B1E5E6"
         strokeOpacity="0.65"
         strokeWidth="74"
         strokeLinecap="round"
@@ -261,7 +261,7 @@ function StaticRibbonFallback() {
       <path
         d="M540,-40 C660,180 760,340 940,540 C1040,650 1130,740 1240,830"
         fill="none"
-        stroke="#5A1720"
+        stroke="#F7ADAD"
         strokeOpacity="0.16"
         strokeWidth="42"
         strokeLinecap="round"

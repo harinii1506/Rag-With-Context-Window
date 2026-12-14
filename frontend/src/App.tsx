@@ -12,7 +12,7 @@ function MainWorkspaceContent() {
   if (loadingInitial) {
     return (
       <div className="editorial-card" style={{ marginTop: '2rem', textAlign: 'center' }}>
-        <h2 style={{ fontSize: 'var(--text-lg)' }}>Connecting to CogniRAG…</h2>
+        <h2 style={{ fontSize: 'var(--text-lg)' }}>Connecting to ELORA…</h2>
         <p style={{ color: 'var(--color-ink-muted)', marginBottom: 0 }}>
           Loading workspaces, persistent knowledge index, and conversation history.
         </p>

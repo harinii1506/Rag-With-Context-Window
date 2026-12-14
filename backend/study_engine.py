@@ -201,7 +201,7 @@ Documents:
         prompt=prompt,
         model=model or DEFAULT_MODEL,
         system_instruction=(
-            "You are CogniRAG Study Mode. Output strictly valid JSON matching the requested schema, "
+            "You are ELORA Study Mode. Output strictly valid JSON matching the requested schema, "
             "grounded exclusively in the supplied document excerpts."
         ),
         temperature=0.3,

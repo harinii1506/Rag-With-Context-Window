@@ -1,4 +1,4 @@
-"""SQLite persistence layer for CogniRAG workspaces, documents, chunks, chat, study, and settings."""
+"""SQLite persistence layer for ELORA workspaces, documents, chunks, chat, study, and settings."""
 
 from __future__ import annotations
 

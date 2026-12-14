@@ -37,7 +37,7 @@ typing_extensions==4.16.0
 urllib3==2.8.0
 websockets==17.4
 
-# CogniRAG Backend, RAG, Vector Store, PDF Export & Test Dependencies
+# ELORA Backend, RAG, Vector Store, PDF Export & Test Dependencies
 faiss-cpu==1.16.1
 fastapi==0.168.0
 httpx==0.29.0

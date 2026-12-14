@@ -1,6 +1,6 @@
-# CogniRAG — AI Assistant with Your Knowledge
+# ELORA — AI Assistant with Your Knowledge
 
-CogniRAG is a full-stack AI knowledge assistant combining a Python FastAPI + SQLite + FAISS/NumPy RAG backend with a React + TypeScript + Three.js editorial interface.
+ELORA is a full-stack AI knowledge assistant combining a Python FastAPI + SQLite + FAISS/NumPy RAG backend with a React + TypeScript + Three.js editorial interface.
 
 ## Preserved Existing CLI
 Your original Gemini CLI chatbot remains preserved and runnable at any time:
@@ -11,7 +11,7 @@ Your original Gemini CLI chatbot remains preserved and runnable at any time:
 - SDK: `google-genai`
 - Memory: `previous_interaction_id` via `client.interactions.create(...)`
 
-## Running CogniRAG (Full Web App)
+## Running ELORA (Full Web App)
 
 ### Option 1: Single Command (FastAPI serving API + built frontend)
 ```powershell

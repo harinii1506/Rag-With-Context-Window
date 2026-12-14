@@ -265,7 +265,7 @@ export function FoundationProvider({ children }: { children: ReactNode }) {
       } catch (err) {
         if (!mounted) return;
         setBootstrapError(
-          err instanceof Error ? err.message : 'Unable to connect to CogniRAG backend.'
+          err instanceof Error ? err.message : 'Unable to connect to ELORA backend.'
         );
       } finally {
         if (mounted) setLoadingInitial(false);

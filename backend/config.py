@@ -1,4 +1,4 @@
-"""Central configuration and security defaults for CogniRAG backend."""
+"""Central configuration and security defaults for ELORA backend."""
 
 from __future__ import annotations
 

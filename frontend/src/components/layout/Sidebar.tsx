@@ -137,7 +137,7 @@ export default function Sidebar() {
             <div className="brand-lockup">
               <BrandMark size={34} />
               <div>
-                <div className="brand-title">CogniRAG</div>
+                <div className="brand-title">ELORA</div>
                 <div className="brand-tagline">AI Assistant with Your Knowledge</div>
               </div>
             </div>
@@ -149,8 +149,8 @@ export default function Sidebar() {
               aria-label="Close sidebar"
               style={{
                 background: 'transparent',
-                borderColor: 'rgba(241, 226, 209, 0.25)',
-                color: '#F1E2D1',
+                borderColor: 'var(--color-border-strong)',
+                color: 'var(--color-ink)',
               }}
             >
               <X size={18} />
@@ -183,8 +183,8 @@ export default function Sidebar() {
                 padding: '0.46rem 0.65rem',
                 borderRadius: 'var(--radius-sm)',
                 border: '1px solid var(--color-sidebar-border)',
-                backgroundColor: 'var(--color-wine)',
-                color: 'var(--color-cream)',
+                backgroundColor: 'var(--color-dominant)',
+                color: 'var(--color-ink)',
                 fontSize: '0.84rem',
                 fontWeight: 600,
               }}
@@ -283,9 +283,9 @@ export default function Sidebar() {
                                   minWidth: 0,
                                   padding: '0.22rem 0.4rem',
                                   borderRadius: '4px',
-                                  border: '1px solid var(--color-beige)',
-                                  backgroundColor: 'var(--color-wine-dark)',
-                                  color: 'var(--color-cream)',
+                                  border: '1px solid var(--color-accent)',
+                                  backgroundColor: 'var(--color-dominant)',
+                                  color: 'var(--color-ink)',
                                   fontSize: '0.8rem',
                                 }}
                               />
@@ -378,7 +378,7 @@ export default function Sidebar() {
               fontFamily: 'var(--font-mono)',
               fontSize: '0.68rem',
               color: 'var(--color-beige)',
-              border: '1px solid rgba(241, 226, 209, 0.25)',
+              border: '1px solid var(--color-border-strong)',
               padding: '0.18rem 0.45rem',
               borderRadius: '4px',
             }}
