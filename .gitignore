@@ -1,4 +1,9 @@
 .venv/
 .env
-__pycahe__
-*.__pycahe__
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+.pytest_cache/
+data/
+frontend/node_modules/
+frontend/dist/
